@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "Polynomially Ambiguous Weighted Automata over Fields: A Proof of the Mazowiecki–Puch–Smertnig Eigenvalue Conjectures"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "Mazowiecki, Puch and Smertnig conjectured (STACS 2026, Conjectures 33 and 34) that a function f: Σ* → K recognised by a weighted automaton over a field K is recognised by a polynomially ambiguous one whenever all eigenvalues of the transition matrices M(w) lie in a finitely generated semigroup G ⊆ K̄ with α^N ∈ K for all α ∈ G. Puch and Smertnig had proved this when every transition matrix is invertible. We prove both conjectures over every field, in every characteristic, without assuming minimality. More precisely, f is a K-linear combination of Cauchy products of at most m rational Pólya series, where m is the composition length of the representation, so f is recognised by an automaton with O(|w|^(m−1)) accepting runs. The mechanism is a corner reduction: an element of minimal nonzero rank in each irreducible block cuts out a semigroup of invertible maps that controls the block at the level of series, and unit equations confine that semigroup to finitely many cosets of a block-scalar group."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/mazowiecki-puch-smertnig-2502-07356-polyamb"
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.25543466"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25543466"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "weighted automata"
+  - "polynomial ambiguity"
+  - "rational series"
+  - "Pólya series"
+  - "matrix semigroups"
+  - "unit equations"
+references:
+  - type: article
+    title: "Pumping-Like Results for Copyless Cost Register Automata and Polynomially Ambiguous Weighted Automata"
+    authors:
+      - given-names: "Filip"
+        family-names: "Mazowiecki"
+      - given-names: "Antoni"
+        family-names: "Puch"
+      - given-names: "Daniel"
+        family-names: "Smertnig"
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2502.07356"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/2502.07356"
