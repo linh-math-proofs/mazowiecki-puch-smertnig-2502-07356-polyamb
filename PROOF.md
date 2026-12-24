@@ -4,6 +4,7 @@
 - **Repository:** <https://github.com/linh-math-proofs/mazowiecki-puch-smertnig-2502-07356-polyamb>
 - **Source problem:** arXiv:2502.07356
 - **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25543466>
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-24-000277](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000277&version=1)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
@@ -369,7 +370,7 @@ For~(main-b), drop summands with $\pi(C_\varsigma)=0$; each $\xi_{\varsigma,j}$ 
 
 ## Verification and Acknowledgments
 
-The language models Gemini 4 Carbon, Claude Fable 5.2, and Claude Opus 5.5 did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof that $f$ is recognised by a polynomially ambiguous weighted automaton under the hypotheses of Theorem~(thm:main) (Conjecture~34 of~\cite{MPS} for an arbitrary recognising automaton) is archived at <https://doi.org/10.5281/zenodo.25543466>; it takes the two unit equation theorems, the Bell--Smertnig theorem~\cite[Theorem~1.2]{BS21} and the finite generation of radicals~\cite[Lemma~4.3]{BS21} as explicit hypotheses, and does not formalise the normal form~(main-a), the exponent $m-1$ in~(main-b), or Corollary~(cor:char).
+The language models Gemini 4 Carbon, Claude Fable 5.2, and Claude Opus 5.5 did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof that $f$ is recognised by a polynomially ambiguous weighted automaton under the hypotheses of Theorem~(thm:main) (Conjecture~34 of~\cite{MPS} for an arbitrary recognising automaton) is archived at <https://doi.org/10.5281/zenodo.25543466>; it takes the two unit equation theorems, the Bell--Smertnig theorem~\cite[Theorem~1.2]{BS21} and the finite generation of radicals~\cite[Lemma~4.3]{BS21} as explicit hypotheses, and does not formalise the normal form~(main-a), the exponent $m-1$ in~(main-b), or Corollary~(cor:char). The formalization is independently verified and registered in the Palomar Registry (`PALOMAR-2026-12-24-000277`, <https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000277&version=1>).
 
 ## References
 
