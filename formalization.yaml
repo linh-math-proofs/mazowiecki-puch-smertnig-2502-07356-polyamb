@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Polynomially Ambiguous Weighted Automata over Fields: A Proof of the Mazowiecki–Puch–Smertnig Eigenvalue Conjectures"
+  description: "Mazowiecki, Puch and Smertnig conjectured (STACS 2026, Conjectures 33 and 34) that a function f: Σ* → K recognised by a weighted automaton over a field K is recognised by a polynomially ambiguous one whenever all eigenvalues of the transition matrices M(w) lie in a finitely generated semigroup G ⊆ K̄ with α^N ∈ K for all α ∈ G. Puch and Smertnig had proved this when every transition matrix is invertible. We prove both conjectures over every field, in every characteristic, without assuming minimality. More precisely, f is a K-linear combination of Cauchy products of at most m rational Pólya series, where m is the composition length of the representation, so f is recognised by an automaton with O(|w|^(m−1)) accepting runs. The mechanism is a corner reduction: an element of minimal nonzero rank in each irreducible block cuts out a semigroup of invertible maps that controls the block at the level of series, and unit equations confine that semigroup to finitely many cosets of a block-scalar group. The Lean formalization is conditional: MazowieckiPuchSmertnig2502.main_target takes four explicit Prop hypotheses (UnitEquationChar0, DerksenMasserCharP, BellSmertnigPolya, RadicalFG) restating cited published theorems; Lean checks the implication, not the hypotheses."
+  authors:
+    - "Linh V. H. Le"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Linh V. H. Le"
+
+classification:
+  arxiv: ["cs.FL", "math.RA", "math.NT"]
+  msc2020: ["68Q45", "20M30", "11D61", "16S50"]
+
+sources:
+  - title: "Polynomially Ambiguous Weighted Automata over Fields: A Proof of the Mazowiecki–Puch–Smertnig Eigenvalue Conjectures"
+    authors:
+      - "Linh V. H. Le"
+    id: "url:https://github.com/linh-math-proofs/mazowiecki-puch-smertnig-2502-07356-polyamb"
+    type: "original-proof"
+    location: "https://github.com/linh-math-proofs/mazowiecki-puch-smertnig-2502-07356-polyamb/blob/main/RESEARCH_NOTE.pdf"
+    relationship: "other"
+    note: "Accompanying self-contained mathematical note RESEARCH_NOTE.pdf at repository root."
+    license: "Apache-2.0"
+  - title: "Pumping-Like Results for Copyless Cost Register Automata and Polynomially Ambiguous Weighted Automata"
+    authors:
+      - "Filip Mazowiecki"
+      - "Antoni Puch"
+      - "Daniel Smertnig"
+    id: "arxiv:2502.07356"
+    type: "paper"
+    location: "https://arxiv.org/abs/2502.07356"
+    relationship: "background"
+    note: "Proves Conjecture 33 (pumping form) and Conjecture 34 (global eigenvalue form) of the source paper (STACS 2026, LIPIcs, vol. 364, 67:1–67:21, doi:10.4230/LIPIcs.STACS.2026.67; numbering identical in the proceedings and arXiv:2502.07356 versions), over every field and in every characteristic. The invertible case was proved by Puch and Smertnig (arXiv:2410.03444, Theorem 1.6(2))."
+    license: "unknown"
+
+related_formalizations: []
+
+status:
+  scope: "main_target proves InverseGlobalConjecture (answer = true): for every field K and finite alphabet Σ, if f: Σ* → K is recognised by a weighted automaton all of whose eigenvalues of all M(w) lie in a finitely generated subsemigroup G of the algebraic closure of K with α^N ∈ K for all α ∈ G, then f is recognised by a polynomially ambiguous weighted automaton over K. This is the qualitative conclusion of Theorem A for an arbitrary (not necessarily minimal) recognising automaton, i.e. Conjecture 34 of the source paper. It is conditional on four cited theorems stated as explicit hypotheses: UnitEquationChar0 (Evertse; van der Poorten–Schlickewei), DerksenMasserCharP (Derksen–Masser, Theorem 3(1)), BellSmertnigPolya (Bell–Smertnig, Theorem 1.2) and RadicalFG (Bell–Smertnig, Lemma 4.3)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "MazowieckiPuchSmertnig2502.main_target"
+      file: "Challenge.lean"
+      comparator_config: "comparator.json"
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      literature_dependencies:
+        - statement: "UnitEquationChar0 (explicit Prop hypothesis of MazowieckiPuchSmertnig2502.main_target, Challenge.lean line 166; restates the published theorem cited in its docstring)"
+        - statement: "DerksenMasserCharP (explicit Prop hypothesis of MazowieckiPuchSmertnig2502.main_target, Challenge.lean line 180; restates the published theorem cited in its docstring)"
+        - statement: "BellSmertnigPolya (explicit Prop hypothesis of MazowieckiPuchSmertnig2502.main_target, Challenge.lean line 198; restates the published theorem cited in its docstring)"
+        - statement: "RadicalFG (explicit Prop hypothesis of MazowieckiPuchSmertnig2502.main_target, Challenge.lean line 210; restates the published theorem cited in its docstring)"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini 4 Carbon"
+        - "Claude Fable 5.2"
+        - "Claude Opus 5.5"
+      framework: "AI-assisted theorem proving and Lean 4 formalization"
+      tool_setup: "AI-assisted proof search and Lean 4 formalization verified with lake build, leanchecker, and Comparator."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Linux workstation"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: "Exact-arithmetic sanity checks in Python/Sage (rational and F_3(t) matrix computations, unambiguity and series-equality checks on all short words); every verification script exits with zero failures."
+
+fidelity:
+  divergences: "The Lean hypothesis asks that all eigenvalues (including 0) of all M(w) lie in G, while (H1) of Theorem A concerns only nonzero eigenvalues; the two are equivalent after replacing G by G ∪ {0}. Lean proves only polynomial ambiguity: the Cauchy-product normal form of Theorem A(a), the run bound C(|w|+1)^{m−1} with m the composition length, and the equivalences of Corollary B (which also use Theorem 28 and Lemma 35 of the source paper) are not formalised. The formal proof works over the algebraic closure Ω of K instead of a finite extension L of a finitely generated subfield K1 (finiteness of μ_∞(L) is replaced by finiteness of the torsion of Γ, and restriction of scalars by projecting the Ω-span of K-rational series with K-linear functionals), derives the block-triangular expansion by induction on two blocks via a last-exit identity rather than an m-block composition series, and generalises the Cauchy-product lemma to polynomially ambiguous factors."
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Linh V. H. Le"
+  notes: "Audited against the source problem statement and checked by Comparator."
+
+alignment:
+  namespace: "MazowieckiPuchSmertnig2502"
+  statements:
+    - source: "Polynomially Ambiguous Weighted Automata over Fields: A Proof of the Mazowiecki–Puch–Smertnig Eigenvalue Conjectures"
+      lean: "MazowieckiPuchSmertnig2502.main_target"
+      module: "Challenge"
+      status: "proved"
+      note: "Mechanically checked in Lean 4 via Comparator as an implication from the explicit Prop hypotheses UnitEquationChar0, DerksenMasserCharP, BellSmertnigPolya, RadicalFG (assumed, not proved in Lean)."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

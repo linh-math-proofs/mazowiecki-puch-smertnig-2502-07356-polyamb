@@ -1,0 +1,177 @@
+name = "proof_ws"
+version = "0.1.0"
+defaultTargets = ["AutCauchy", "AutClosure", "Basic", "BlockBound", "BlockTri", "Burnside", "BurnsideFinite", "Corner", "Defs4", "Diag0", "EntryDecomp", "FrobOrbit", "GammaFacts", "JointEig", "JointSteady", "LastExit", "LinAlg", "LineAvoid", "Main", "NoLinearGrowth", "PolyLog", "PolyaProj", "Reduction", "RefineSeq", "RefineSpan", "Refinement", "Runs", "Sandwich", "Separating", "Series", "SpanLemmas", "Sparse", "SparseRatios", "SparseRatiosFG", "Steady", "SteadyP1", "Thm41", "UEFinite", "VanishingSums", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "AutCauchy"
+roots = ["AutCauchy"]
+
+[[lean_lib]]
+name = "AutClosure"
+roots = ["AutClosure"]
+
+[[lean_lib]]
+name = "Basic"
+roots = ["Basic"]
+
+[[lean_lib]]
+name = "BlockBound"
+roots = ["BlockBound"]
+
+[[lean_lib]]
+name = "BlockTri"
+roots = ["BlockTri"]
+
+[[lean_lib]]
+name = "Burnside"
+roots = ["Burnside"]
+
+[[lean_lib]]
+name = "BurnsideFinite"
+roots = ["BurnsideFinite"]
+
+[[lean_lib]]
+name = "Corner"
+roots = ["Corner"]
+
+[[lean_lib]]
+name = "Defs4"
+roots = ["Defs4"]
+
+[[lean_lib]]
+name = "Diag0"
+roots = ["Diag0"]
+
+[[lean_lib]]
+name = "EntryDecomp"
+roots = ["EntryDecomp"]
+
+[[lean_lib]]
+name = "FrobOrbit"
+roots = ["FrobOrbit"]
+
+[[lean_lib]]
+name = "GammaFacts"
+roots = ["GammaFacts"]
+
+[[lean_lib]]
+name = "JointEig"
+roots = ["JointEig"]
+
+[[lean_lib]]
+name = "JointSteady"
+roots = ["JointSteady"]
+
+[[lean_lib]]
+name = "LastExit"
+roots = ["LastExit"]
+
+[[lean_lib]]
+name = "LinAlg"
+roots = ["LinAlg"]
+
+[[lean_lib]]
+name = "LineAvoid"
+roots = ["LineAvoid"]
+
+[[lean_lib]]
+name = "Main"
+roots = ["Main"]
+
+[[lean_lib]]
+name = "NoLinearGrowth"
+roots = ["NoLinearGrowth"]
+
+[[lean_lib]]
+name = "PolyLog"
+roots = ["PolyLog"]
+
+[[lean_lib]]
+name = "PolyaProj"
+roots = ["PolyaProj"]
+
+[[lean_lib]]
+name = "Reduction"
+roots = ["Reduction"]
+
+[[lean_lib]]
+name = "RefineSeq"
+roots = ["RefineSeq"]
+
+[[lean_lib]]
+name = "RefineSpan"
+roots = ["RefineSpan"]
+
+[[lean_lib]]
+name = "Refinement"
+roots = ["Refinement"]
+
+[[lean_lib]]
+name = "Runs"
+roots = ["Runs"]
+
+[[lean_lib]]
+name = "Sandwich"
+roots = ["Sandwich"]
+
+[[lean_lib]]
+name = "Separating"
+roots = ["Separating"]
+
+[[lean_lib]]
+name = "Series"
+roots = ["Series"]
+
+[[lean_lib]]
+name = "SpanLemmas"
+roots = ["SpanLemmas"]
+
+[[lean_lib]]
+name = "Sparse"
+roots = ["Sparse"]
+
+[[lean_lib]]
+name = "SparseRatios"
+roots = ["SparseRatios"]
+
+[[lean_lib]]
+name = "SparseRatiosFG"
+roots = ["SparseRatiosFG"]
+
+[[lean_lib]]
+name = "Steady"
+roots = ["Steady"]
+
+[[lean_lib]]
+name = "SteadyP1"
+roots = ["SteadyP1"]
+
+[[lean_lib]]
+name = "Thm41"
+roots = ["Thm41"]
+
+[[lean_lib]]
+name = "UEFinite"
+roots = ["UEFinite"]
+
+[[lean_lib]]
+name = "VanishingSums"
+roots = ["VanishingSums"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
